@@ -1,0 +1,43 @@
+
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Speech-to-Text Pad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Kevin_MacLeod/Calming/Kevin_MacLeod_-_Dreams_Become_Real.mp3" type="audio/mpeg">
+    </audio>
+
+    <h1>Speech-to-Text Pad</h1>
+
+    <div class="container">
+
+        <textarea id="textbox" placeholder="...Your speech will appear here..."></textarea>
+
+        <div class="btn-row">
+            <button id="startBtn">🎤 Start Listening</button>
+            <button id="stopBtn">🛑 Stop Listening</button>
+            <button id="saveBtn">💾 Save Note</button>
+        </div>
+
+        <h2>Saved Notes</h2>
+        <div id="notesList"></div>
+
+        <button id="clearBtn" class="clear">🧹 Clear All Notes</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
